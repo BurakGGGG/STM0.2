@@ -70,9 +70,9 @@ static void MX_TIM4_Init(void);
 /* USER CODE BEGIN 0 */
 
 /* ===================== ROBOT SABITLERI ===================== */
-#define WHEEL_DIAM_MM      100.0f   // 10cm
-#define WHEEL_BASE_MM      420.0f   // iki teker arası 42cm
-#define COUNTS_PER_REV     1600.0f  // (örnek) 1000 PPR * 4 (quadrature x4)
+#define WHEEL_DIAM_MM      102.0f   // 10cm
+#define WHEEL_BASE_MM      430.0f   // iki teker arası 42cm
+#define COUNTS_PER_REV     4000.0f  // (örnek) 1000 PPR * 4 (quadrature x4)
 
 /* Encoder yönü ters ise 1 yap */
 #define INV_LEFT_ENCODER   0
